@@ -2,13 +2,13 @@
 
 Belirli bir Telegram grubunda, belirlediğiniz bir botun (örneğin `@randymbot`) attığı mesajları **gerçek zamanlı** olarak yakalar ve **Pushbullet** üzerinden telefonunuza anında bildirim gönderir.
 
-İlgilendiğiniz bir botun mesajlarını kaçırmamak için birebirdir: drop alarmı, fırsat bildirimleri, oyun botu duyuruları vb.
+İlgilendiğiniz bir kişinin mesajlarını kaçırmamak için birebirdir: drop alarmı, fırsat bildirimleri, oyun botu duyuruları vb.
 
 ---
 
 ## Özellikler
 
-- 🎯 Sadece belirlediğiniz **tek bir botun** mesajlarını dinler, diğer mesajları yok sayar.
+- 🎯 Sadece belirlediğiniz **tek bir kişinin** mesajlarını dinler, diğer mesajları yok sayar.
 - 📲 **Pushbullet** ile telefonunuza anında push bildirim gönderir.
 - 🔗 Bildirime mesajın **doğrudan linkini** ekler — tek tıkla mesaja gidersiniz.
 - 🛡️ Yapılandırılabilir **hız sınırı** sayesinde bildirim spam'i olmaz.
@@ -79,9 +79,9 @@ Supergroup/kanal ID'leri `-100` ön ekiyle başlar (örn. `-1001234567890`). ID'
 - Telegram'da `@userinfobot` ile konuşun ve hedef gruba/kanala bir mesaj iletin (forward).
 - Veya Telegram Desktop'ta grup linkine sağ tıklayıp "Copy Link" seçin: `t.me/c/1234567890/1` ise ID'niz `-1001234567890` olur.
 
-### `TAKIP_EDILEN_BOT`
+### `TAKIP_EDILEN_KISI`
 
-Takip etmek istediğiniz botun kullanıcı adı, **başında `@` olmadan**. Örneğin `@randymbot` için `randymbot` yazın.
+Takip etmek istediğiniz kiişinin kullanıcı adı, **başında `@` olmadan**. Örneğin `@katıl` için `katıl` yazın.
 
 ---
 
@@ -99,7 +99,7 @@ Başarılı çalıştığında konsolda şu mesajı görürsünüz:
 🚀 @ornekbot botunun mesajları takip ediliyor...
 ```
 
-Hedef bot bir mesaj attığında telefonunuza Pushbullet bildirimi düşer ve konsolda şu satır belirir:
+Hedef kişi bir mesaj attığında telefonunuza Pushbullet bildirimi düşer ve konsolda şu satır belirir:
 
 ```
 ✅ @ornekbot mesajı yakalandı ve bildirim gönderildi!
